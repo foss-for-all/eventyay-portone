@@ -1,0 +1,4 @@
+recursive-include eventyay_portone/static *
+recursive-include eventyay_portone/templates *
+recursive-include eventyay_portone/locale *
+include LICENSE
